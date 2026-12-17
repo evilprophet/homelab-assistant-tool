@@ -12,3 +12,9 @@ framework:
     # X-Forwarded-Prefix and 'x-forwarded-prefix' added to trusted_headers,
     # which is not part of Symfony's default set.
     version_strategy: 'EvilStudio\HAT\Service\Infrastructure\AssetMtimeVersionStrategy'
+
+when@test:
+  framework:
+    test: true
+    session:
+      storage_factory_id: session.storage.factory.mock_file
