@@ -21,7 +21,7 @@ Every push and merge request triggers one quality job that runs linting followed
 
 ### 📄 File
 
-- `.gitlab-ci.yml`, which includes `php-quality@v1.8.0` from the shared CI/CD component catalog
+- `.gitlab-ci.yml`, which includes `php-quality@v1.12.0` from the shared CI/CD component catalog
 
 ### 🧩 Job
 
