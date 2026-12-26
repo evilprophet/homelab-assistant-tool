@@ -2,10 +2,10 @@ stages:
   - validate
 
 include:
-  - component: $CI_SERVER_FQDN/devops/ci-cd-components/php-quality@v1.12.0
+  - component: $CI_SERVER_FQDN/devops/ci-cd-components/php-quality@v1.13.0
     inputs:
-      extra_system_packages: "libonig-dev libsqlite3-dev"
-      php_extensions: "zip mbstring pdo_sqlite sockets"
+      php_image: "chialab/php:8.4"
+      skip_php_setup: true
       lint_commands:
         - vendor/bin/phpcs --standard=PSR12 --extensions=php src tests
       test_commands:

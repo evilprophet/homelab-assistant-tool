@@ -6,8 +6,7 @@
 
 ## 🧭 Overview
 
-This project uses GitLab CI/CD for automated testing and code quality verification.
-Every push and merge request triggers one quality job that runs linting followed by all test suites.
+This project uses GitLab CI/CD for automated testing and code quality verification. Every push and merge request triggers one quality job that runs linting followed by all test suites.
 
 ### ✨ Pipeline Features
 
@@ -21,7 +20,7 @@ Every push and merge request triggers one quality job that runs linting followed
 
 ### 📄 File
 
-- `.gitlab-ci.yml`, which includes `php-quality@v1.12.0` from the shared CI/CD component catalog
+- `.gitlab-ci.yml`, which includes `php-quality@v1.13.0` from the shared CI/CD component catalog
 
 ### 🧩 Job
 
@@ -57,8 +56,8 @@ bin/phpunit-coverage
 
 ## 🧱 Runtime and Caching
 
-- CI image: `php:8.4-cli`
-- PHP extensions and Composer dependencies are installed once before the combined quality job
+- CI image: `chialab/php:8.4`
+- The image provides PHP extensions and Composer. The job skips PHP setup and installs project dependencies before lint and tests.
 - Cache paths:
     - `.composer-cache/`
     - `vendor/`
